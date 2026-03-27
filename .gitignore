@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+out/
+
+# VS / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# macOS
+.DS_Store
+
+# NuGet
+*.nupkg
+packages/
